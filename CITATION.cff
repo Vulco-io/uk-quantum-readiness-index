@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: If you use this data, please cite it like this.
+title: UK Quantum Readiness Index
+type: dataset
+authors:
+  - name: Vulco.io Ltd
+    website: https://vulco.io
+url: https://vulco.io/quantum-readiness-index
+license: CC-BY-4.0
+version: "2026-12-21"
+date-released: 2026-12-21
+abstract: Weekly totals by sector of UK organisations whose main website offers post-quantum key exchange.
+keywords:
+  - post-quantum cryptography
+  - TLS
+  - ML-KEM
+  - United Kingdom
