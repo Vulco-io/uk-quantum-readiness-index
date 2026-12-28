@@ -5,17 +5,18 @@ Every week we check the main websites of the same UK organisations, sector by se
 ## Latest figures
 
 <!-- latest -->
-Week of 21 December 2026.
+Week of 28 December 2026.
 
-| Sector | Websites measured | Offer post-quantum key exchange | Share |
-|---|---:|---:|---:|
-| FTSE 100 | 96 | 88 | 92% |
-| Banks and building societies | 48 | 41 | 85% |
-| Law firms | 37 | 31 | 84% |
-| Councils | 332 | 236 | 71% |
-| Universities | 124 | 67 | 54% |
-| NHS trusts and boards | 188 | 91 | 48% |
-| **All of these** | 825 | 554 | 67% |
+| Sector | Websites measured | Offer post-quantum key exchange | Share | Certificate from a P-256 authority |
+|---|---:|---:|---:|---:|
+| FTSE 100 | 96 | 88 | 92% | 18 of 96 |
+| Banks and building societies | 48 | 41 | 85% | 8 of 48 |
+| Law firms | 37 | 31 | 84% | 12 of 37 |
+| G-Cloud suppliers | 250 | 192 | 77% | 68 of 250 |
+| Councils | 330 | 236 | 72% | 48 of 330 |
+| Universities | 124 | 68 | 55% | 12 of 124 |
+| NHS trusts and boards | 188 | 91 | 48% | 23 of 188 |
+| **All of these** | 1073 | 747 | 70% | |
 <!-- /latest -->
 
 Many websites get this from their content delivery network, so a yes says little about the systems behind the website.

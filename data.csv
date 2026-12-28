@@ -5,3 +5,10 @@ week_starting,sector,websites_in_sample,websites_measured,post_quantum_key_excha
 2026-12-21,"Law firms",38,37,31,37,,
 2026-12-21,"NHS trusts and boards",189,188,91,180,,
 2026-12-21,"Universities",125,124,67,112,,
+2026-12-28,"Banks and building societies",48,48,41,46,8,48
+2026-12-28,"Councils",340,330,236,305,48,330
+2026-12-28,"FTSE 100",97,96,88,92,18,96
+2026-12-28,"G-Cloud suppliers",250,250,192,245,68,250
+2026-12-28,"Law firms",38,37,31,37,12,37
+2026-12-28,"NHS trusts and boards",189,188,91,180,23,188
+2026-12-28,"Universities",125,124,68,112,12,124
